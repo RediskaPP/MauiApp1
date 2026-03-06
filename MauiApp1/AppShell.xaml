@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    Shell.FlyoutHeaderBehavior="Fixed"
+    x:Class="MauiApp1.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:MauiApp1"
+    BackgroundColor="DarkBlue"
+    Title="MauiApp1">
+
+    <!--
+        <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+    <ShellContent
+        Title="Shell"
+        Icon="sss.jpg"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="ShellPage" />
+    -->
+    
+    <!--
+        <FlyoutItem
+        Title="Home"
+        FlyoutIcon="sss.jpg"
+        Route="MainPage">
+        <ShellContent ContentTemplate="{DataTemplate local:MainPage}"/>
+    </FlyoutItem>
+    
+    <FlyoutItem
+    Title="Shell"
+    FlyoutIcon="sss.jpg"
+    Route="ShellPage">
+    <ShellContent ContentTemplate="{DataTemplate local:ShellPage}"/>
+    </FlyoutItem>
+    -->
+    <TabBar Shell.TabBarBackgroundColor="Crimson" Shell.TabBarForegroundColor="Aquamarine" Shell.TabBarTitleColor="Aqua">
+        <Tab Title="Home">
+            <ShellContent ContentTemplate="{DataTemplate local:MainPage}"/>
+        </Tab>
+        <Tab Title="Shell">
+            <ShellContent ContentTemplate="{DataTemplate local:ShellPage}"/>
+        </Tab>
+    </TabBar>
+    <Shell.FlyoutHeader>
+        <Label Text="pupa" HorizontalTextAlignment="Center" Margin="10" TextColor="Blue" FontAttributes="Bold"></Label>
+    </Shell.FlyoutHeader>
+    <Shell.FlyoutFooter>
+        <Button Text="adasasdasdaads"></Button>
+    </Shell.FlyoutFooter>
+    <!--
+    -->
+    <FlyoutItem FlyoutDisplayOptions="AsMultipleItems">
+        <Tab Title="group elements" FlyoutDisplayOptions="AsMultipleItems">
+            <ShellContent Title="Home" ContentTemplate="{DataTemplate local:MainPage}"/>
+            <ShellContent Title="Shell" ContentTemplate="{DataTemplate local:ShellPage}"/>
+        </Tab>
+    </FlyoutItem>
+    <MenuItem Text="dddd" Clicked="MenuItem_Clicked"></MenuItem>
+</Shell>
